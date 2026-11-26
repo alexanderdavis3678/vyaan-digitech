@@ -1,0 +1,47 @@
+{
+ "count": 633,
+ "w": 1920,
+ "h": 1098,
+ "fps": 24,
+ "bg": "#0c0d10",
+ "bgMeasured": "#08080b",
+ "key": false,
+ "beats": [
+  {
+   "id": "nib",
+   "from": 0.0,
+   "to": 0.25
+  },
+  {
+   "id": "grid",
+   "from": 0.25,
+   "to": 0.5
+  },
+  {
+   "id": "poster",
+   "from": 0.5,
+   "to": 0.64
+  },
+  {
+   "id": "bars",
+   "from": 0.64,
+   "to": 0.78
+  },
+  {
+   "id": "network",
+   "from": 0.78,
+   "to": 1.0
+  }
+ ],
+ "mobile": {
+  "dir": "m/",
+  "w": 1152,
+  "h": 658
+ },
+ "posters": [
+  "p_1.webp",
+  "p_2.webp",
+  "p_3.webp",
+  "p_4.webp"
+ ]
+}
